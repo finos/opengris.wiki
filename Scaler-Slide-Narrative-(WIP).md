@@ -7,5 +7,5 @@
 3. Examples  
   a. Market Research  
   b. Portfolio - Quantlib  
-  c. Performance
+  c. Performance  
   d. Alpha Forecasting
