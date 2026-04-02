@@ -8,8 +8,7 @@
 6. Quantlib image - Done
 10. Claude skill to scalerize - (extra, low priority)
 
-| Example             | Parfun | Pargraph | Status         | Speedup |
-| ------------------- | ------ | -------- | -------------- | ------- |
-| FRTB                | Yes    | Yes      | Testing on AWS | NA      |
-| Implied Vol Surface | Yes    | Yes      | In Progress    | NA      |
-| Alpha Research      | Yes    | Yes      | In Progress    | NA      |
+| Examples            | Parfun | Pargraph | Status      | Speedup |
+| ------------------- | ------ | -------- | ----------- | ------- |
+| Implied Vol Surface | Yes    | No       | DONE        | 33x     |
+| Alpha Research      | Yes    | No       | In progress | \>= 52x |
