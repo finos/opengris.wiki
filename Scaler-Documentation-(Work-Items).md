@@ -11,5 +11,5 @@
 |                     | Parfun | Pargraph | Status         | Speedup |
 | ------------------- | ------ | -------- | -------------- | ------- |
 | FRTB                | Yes    | Yes      | Testing on AWS | NA      |
-| Implied Vol Surface | Yes    | Yes      | Waiting        | NA      |
-| Alpha Research      | Yes    | Yes      | Waiting        | NA      |
+| Implied Vol Surface | Yes    | Yes      | In Progress    | NA      |
+| Alpha Research      | Yes    | Yes      | In Progress    | NA      |
